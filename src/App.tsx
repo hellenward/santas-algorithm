@@ -42,7 +42,7 @@ function App() {
             <div className="beta">BETA</div>
           </div>
 
-          <p>
+          <p className="instructions">
             Complete this form to discover whether you have been
             naughty or nice this year!
           </p>
