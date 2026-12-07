@@ -1,11 +1,15 @@
 import './naughty.css'
 import { ScoreGauge } from '../ScoreGauge';
 
-export const Naughty = ({percentage}) => {
+type NaughtyProps = {
+  percentage: number;
+};
+
+export const Naughty = ({percentage}: NaughtyProps) => {
     return (
         <>
             <div className="naughty-title">NAUGHTY LIST CONFIRMED</div>
-            <ScoreGauge className="score-gauge" color='#c94848' score={percentage} label="Naughtiness" />
+            <ScoreGauge color='#c94848' score={percentage} label="Naughtiness" />
             <h3>Where do we even begin?</h3>
             <p>Your results have been flagged by our automated naughtiness detection system. An elf has been assigned to your case and is currently re-assessing all their career choices.</p>
             <hr className="dividing-line" />

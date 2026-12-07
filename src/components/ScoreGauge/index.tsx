@@ -1,4 +1,10 @@
-export const ScoreGauge = ({ score, color, label }) => {
+type ScoreGaugeProps = {
+  score: number;
+  color: string;
+  label: string;
+};
+
+export const ScoreGauge = ({ score, color, label }: ScoreGaugeProps) => {
   return (
     <svg
       viewBox="0 0 200 125"

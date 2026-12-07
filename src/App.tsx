@@ -17,7 +17,7 @@ function App() {
   question: questions[currentQuestion]
 });
 
-  const handleSubmit = (formData) => {
+  const handleSubmit = (formData: FormData) => {
     const answer = Number(formData.get("answer"));
 
     setUserScore(prev => prev + answer);

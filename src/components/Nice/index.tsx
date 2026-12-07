@@ -1,11 +1,15 @@
 import './nice.css';
 import { ScoreGauge } from '../ScoreGauge';
 
-export const Nice = ({percentage}) => {
+type NiceProps = {
+  percentage: number;
+};
+
+export const Nice = ({percentage}: NiceProps) => {
         return (
         <>
             <div className="nice-title">NICE LIST CONFIRMED</div>
-            <ScoreGauge className="score-gauge" color='#48c980' score={percentage} label="Niceness" />
+            <ScoreGauge color='#48c980' score={percentage} label="Niceness" />
             <h3>Congratulations! You are statistically delightful.</h3>
             <p>Following an extensive analysis of your moral fibre, Santa's Algorithm has determined that you are eligible for Christmas presents.</p>
             <hr className="dividing-line" />
