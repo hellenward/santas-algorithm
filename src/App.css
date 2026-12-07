@@ -16,6 +16,10 @@ h1 {
   padding: 3px;
   width: 5%;
   color: black;
+
+  @media (max-width: 1024px) {
+    width: fit-content;
+  }
 }
 
 .instructions {
@@ -27,6 +31,11 @@ h1 {
   margin: auto;
   font-size: 16px;
   line-height: normal;
+
+  @media (max-width: 1024px) {
+    margin: 15px 5px;
+    width: 100%;
+  }
 }
 
 .warning {
