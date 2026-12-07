@@ -1,0 +1,12 @@
+.nice-title {
+    color: #48c964;
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+.score-gauge {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 20px auto;
+}

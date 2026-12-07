@@ -1,0 +1,28 @@
+.naughty-title {
+    color: rgb(235, 112, 112);
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+.score-gauge {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 10px auto;
+}
+
+.dividing-line {
+    width: 95%;
+    margin: 1rem 0;
+}
+
+ul {
+    text-align: left;
+}
+
+.appeal {
+    font-style: oblique;
+    font-size: 0.75rem;
+    text-align: left;
+    margin-left: 1rem;
+}

@@ -1,0 +1,87 @@
+[
+    {
+        "question": "When did you start your Christmas shopping this year?",
+        "answers": [
+            {
+                "answer": "I fully intend to pretend I left presents at home and then go shopping in the boxing day sales. Nobody will ever know!",
+                "score": 2
+            },
+            {
+                "answer": "It's okay, I still have DAYS to go until Christmas... oh wait! Noooooo!",
+                "score": 1
+            },
+            {
+                "answer": "November. I wanted to start early so I could get into the Christmas spirit for the whole of December!",
+                "score": 0
+            }
+        ]
+    },
+    {
+        "question": "What is your favourite Christmas movie?",
+        "answers": [
+            {
+                "answer": "I hate Christmas movies! Bah! Humbug! Oh wait, isn't that from a Christmas movie?",
+                "score": 2
+            },
+            {
+                "answer": "Home Alone. It's violent and based at Christmas.",
+                "score": 1
+            },
+            {
+                "answer": "Anything with a cheesy Christmas plot!",
+                "score": 0
+            }
+        ]
+    },
+    {
+        "question": "Be honest, how good do YOU think you've been this year?",
+        "answers": [
+            {
+                "answer": "Well, they had to drop the charges so technically my record is clean...",
+                "score": 2
+            },
+            {
+                "answer": "I've given to charity, been kind to my loved ones and let Auntie Carol have the last mince pie!",
+                "score": 0
+            },
+            {
+                "answer": "Good can be very subjective...",
+                "score": 1
+            }
+        ]
+    },
+    {
+        "question": "Santa has requested access to your internet search history. What's your response?",
+        "answers": [
+            {
+                "answer": "Absolutely! Nothing to hide here.",
+                "score": 0
+            },
+            {
+                "answer": "Can we exclude the period between midnight and 3am?",
+                "score": 2
+            },
+            {
+                "answer": "How much does Santa know about GDPR?",
+                "score": 1
+            }
+        ]
+    },
+    {
+        "question": "Santa has accidentally put you on the nice list. What do you do?",
+        "answers": [
+            {
+                "answer": "Contact the North Pole immediately to correct the error.",
+                "score": 0
+            },
+            {
+                "answer": "Keep very, very quiet.",
+                "score": 2
+            },
+            {
+                "answer": "Leave a five-star review of Santa's administrative processes.",
+                "score": 1
+            }
+        ]
+    }
+]

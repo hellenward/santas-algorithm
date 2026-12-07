@@ -1,0 +1,25 @@
+.warning-icon {
+    width: 80px;
+    height: 80px;
+    color: #d49b26;
+    display: block;
+    margin: 20px auto;
+}
+
+.confused-title {
+    color: #d49b26;
+    font-size: 2rem;
+}
+
+.error-box {
+    background-color: black;
+    color: green;
+    width: 50%;
+    margin: auto;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.table ul {
+    text-align: left;
+}
