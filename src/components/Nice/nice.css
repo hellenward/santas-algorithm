@@ -2,7 +2,9 @@
     color: #48c964;
     font-weight: 500;
     font-size: 2rem;
+    line-height: 1.3;
 }
+
 
 .score-gauge {
     width: 100%;
